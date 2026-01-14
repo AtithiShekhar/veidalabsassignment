@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.veidalabs.learn_with_jiji.app-merged_res-27:/drawable-v21_launch_background.xml.flat",
+        "source": "com.veidalabs.learn_with_jiji.app-main-21:/drawable-v21/launch_background.xml"
+    },
+    {
+        "merged": "com.veidalabs.learn_with_jiji.app-merged_res-27:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.veidalabs.learn_with_jiji.app-main-21:/drawable/ic_launcher_foreground.xml"
+    }
+]

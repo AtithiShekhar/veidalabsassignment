@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.veidalabs.learn_with_jiji.app-mergeDebugResources-25:/values-night-v8/values-night-v8.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\atithi shekhar\\Downloads\\learn_with_jiji\\learn_with_jiji\\android\\app\\src\\main\\res\\values-night\\styles.xml",
+                    "from": {
+                        "startLines": "2,5",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,227",
+                        "endLines": "4,7",
+                        "endColumns": "12,12",
+                        "endOffsets": "222,391"
+                    }
+                }
+            ]
+        }
+    ]
+}

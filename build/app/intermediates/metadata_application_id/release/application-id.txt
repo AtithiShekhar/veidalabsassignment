@@ -1,0 +1,1 @@
+com.veidalabs.learn_with_jiji
